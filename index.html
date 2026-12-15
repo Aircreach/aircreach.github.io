@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aircreach — Software Developer</title>
+<meta name="description" content="Aircreach is a software developer building self-hosted tools: airctl, a declarative script framework, and a Telegram folder search bot with a web app.">
+<style>
+  :root{--bg:#0b0f14;--card:#121922;--line:#223041;--text:#e8eef5;--muted:#9db0c3;--accent:#6ee7c8;--accent2:#8ab8ff}
+  *{box-sizing:border-box} body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(900px 500px at 20% -10%,#17324a 0,transparent 60%),var(--bg);color:var(--text);line-height:1.6}
+  a{color:var(--accent)} .wrap{max-width:960px;margin:0 auto;padding:56px 22px 72px}
+  .kicker{letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-size:12px;font-weight:700}
+  h1{font-size:clamp(36px,6vw,58px);line-height:1.05;margin:14px 0 14px}
+  .lead{font-size:19px;color:var(--muted);max-width:720px}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 8px}
+  .tag{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px;color:var(--muted);background:rgba(255,255,255,.03)}
+  h2{margin:48px 0 16px;font-size:26px} .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+  .card h3{margin:0 0 8px;font-size:19px}.card p{color:var(--muted);margin:0 0 14px}
+  .stack{font-size:13px;color:var(--accent2)} footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+  code{background:#0e1620;border:1px solid var(--line);border-radius:6px;padding:1px 6px}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="kicker">Software development · Self-hosted tools</div>
+  <h1>Aircreach</h1>
+  <p class="lead">I build small, sharp tools for my own infrastructure — server control planes, declarative automation, and search over data that official clients handle poorly. Everything below is a non-commercial personal project, built and run by me.</p>
+  <div class="tags">
+    <span class="tag">Python</span><span class="tag">TypeScript / React</span><span class="tag">Linux &amp; Docker</span>
+    <span class="tag">SQLite FTS5</span><span class="tag">Caddy &amp; Authelia</span><span class="tag">Telegram Bot API</span>
+  </div>
+
+  <h2>Projects</h2>
+  <section class="grid">
+    <article class="card">
+      <h3>airctl</h3>
+      <p>A layered install / audit / observe control plane for a single self-hosted server. Services are registered in a manifest, then <code>airctl status</code> reconciles directories, live listening ports and containers against that manifest and reports drift.</p>
+      <p class="stack">Python (stdlib only) · manifest-driven · 100+ tests</p>
+      <a href="https://github.com/A1rcreach/AirCLI-CTL">github.com/A1rcreach/AirCLI-CTL</a>
+    </article>
+
+    <article class="card">
+      <h3>Telegram Folder Search</h3>
+      <p>A multi-user search bot and web app for searching across all of a user&rsquo;s joined Telegram channels, scoped by folder. Each user searches only their own account, with per-user sessions and a local full-text index, advanced query syntax, and invite-code access.</p>
+      <p class="stack">Python · Telethon · SQLite FTS5 · FastAPI · web app</p>
+    </article>
+
+    <article class="card">
+      <h3>script-framework</h3>
+      <p>A declarative framework for scheduled automation tasks: tasks are described by manifests and config instead of hard-coded numbers, with pluggable auth strategies, retries, circuit breaking, metrics and a results dashboard.</p>
+      <p class="stack">Python · declarative manifests · dashboard</p>
+    </article>
+
+  </section>
+
+  <h2>About this site</h2>
+  <p class="lead" style="font-size:16px">This is my developer portfolio and the home page for the non-commercial software projects above. It is a non-commercial personal portfolio: the projects above, the stack I work with, and how to reach me on GitHub.</p>
+
+  <footer>
+    GitHub: <a href="https://github.com/Aircreach">@Aircreach</a> (I also publish code as <a href="https://github.com/A1rcreach">@A1rcreach</a>)<br>
+    Non-commercial personal projects. No tracking, no ads.
+  </footer>
+</main>
+</body>
+</html>
